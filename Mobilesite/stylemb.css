@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Bungee&display=swap");
+
+header ul {
+  background-color: rgb(201, 190, 190);
+  list-style: none;
+  padding: 0.5em 1.5em;
+  line-height: 1.7em;
+}
+
+/* LoVeHAre */
+nav a:link {
+  background-color: rgb(201, 190, 190);
+}
+nav a:visited {
+  background-color: rgb(201, 190, 190);
+}
+nav a:hover {
+  background-color: rgb(161, 149, 149);
+}
+
+body {
+  background-color: aliceblue;
+  dl {
+    padding: 1em;
+  }
+  p {
+    line-height: 2em;
+  }
+  h1 {
+    font-family: Bungee;
+    color: blue;
+  }
+  h2,
+  h3 {
+    font-family: Oxanium;
+  }
+}
+.knap {
+  font-size: 0.8em;
+  background-color: blue;
+  color: azure;
+  border-radius: 8em;
+  line-height: 5em;
+  font-family: Bitcount Prop Single;
+  padding: 1em;
+}
